@@ -4,6 +4,8 @@ build
 .project
 .settings/
 .classpath
+out/
+*.tmp
 nbactions.xml
 nb-configuration.xml
 nbproject/
